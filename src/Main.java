@@ -2,10 +2,10 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        double kdvOrani = 0.0;
-        double toplamKdv = 0.0;
-        double kdv = 0.0;
-        double para = 0.0;
+        double kdvOrani;
+        double toplamKdv;
+        double kdv;
+        double para;
         Scanner scanner = new Scanner(System.in);
         System.out.println("Girdiğiniz para 1000'den büyükse %8 küçükse %18 KDV Uygulanır.");
         System.out.print("Para Giriniz: ");
